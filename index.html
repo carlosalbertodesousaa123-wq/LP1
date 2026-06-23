@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>No Negociables del Amor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500&display=swap"
+    rel="stylesheet">
+    <link rel="stylesheet" href="css.css">
+</head>
+
+<body>
+
+  <!-- ═══════════════════════════ HERO ═══════════════════════════ -->
+  <div class="hero">
+    <svg class="heart-canvas" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path class="heart-path"
+        d="M40 62 C40 62 14 46 14 28 C14 19.2 21.2 12 30 12 C34.4 12 38.4 14 40 17.2 C41.6 14 45.6 12 50 12 C58.8 12 66 19.2 66 28 C66 46 40 62 40 62 Z" />
+      <line x1="28" y1="36" x2="32" y2="28" stroke="#C4748A" stroke-width="1" opacity="0.5">
+        <animate attributeName="opacity" values="0.5;0;0.5" dur="2s" repeatCount="indefinite" />
+      </line>
+      <line x1="32" y1="28" x2="36" y2="42" stroke="#C4748A" stroke-width="1" opacity="0.5">
+        <animate attributeName="opacity" values="0.5;0;0.5" dur="2s" repeatCount="indefinite" begin="0.1s" />
+      </line>
+      <line x1="36" y1="42" x2="40" y2="32" stroke="#C4748A" stroke-width="1" opacity="0.5">
+        <animate attributeName="opacity" values="0.5;0;0.5" dur="2s" repeatCount="indefinite" begin="0.2s" />
+      </line>
+      <line x1="40" y1="32" x2="44" y2="44" stroke="#C4748A" stroke-width="1" opacity="0.5">
+        <animate attributeName="opacity" values="0.5;0;0.5" dur="2s" repeatCount="indefinite" begin="0.3s" />
+      </line>
+      <line x1="44" y1="44" x2="48" y2="34" stroke="#C4748A" stroke-width="1" opacity="0.5">
+        <animate attributeName="opacity" values="0.5;0;0.5" dur="2s" repeatCount="indefinite" begin="0.4s" />
+      </line>
+      <line x1="48" y1="34" x2="52" y2="38" stroke="#C4748A" stroke-width="1" opacity="0.5">
+        <animate attributeName="opacity" values="0.5;0;0.5" dur="2s" repeatCount="indefinite" begin="0.5s" />
+      </line>
+    </svg>
+
+    <p class="hero-eyebrow"></p>
+
+    <h1>¿Por qué él nunca te pone en <span style="text-decoration: underline; text-decoration-color: red;">primer
+        lugar?</span></h1>
+
+    <div class="vsl-box">
+      <div class="video-overlay" id="muteOverlay">
+        <svg viewBox="0 0 24 24">
+          <path
+            d="M16.5 12c0-1.77-1.02-3.29-2.5-4.03v2.21l2.45 2.45c.03-.2.05-.41.05-.63zm2.5 0c0 .94-.2 1.82-.54 2.64l1.51 1.51C20.63 14.91 21 13.5 21 12c0-4.28-2.99-7.86-7-8.77v2.06c2.89.86 5 3.54 5 6.71zM4.27 3L3 4.27 7.73 9H3v6h4l5 5v-6.73l4.25 4.25c-.67.52-1.42.93-2.25 1.18v2.06c1.38-.31 2.63-.95 3.69-1.81L19.73 21 21 19.73l-9-9L4.27 3zM12 4L9.91 6.09 12 8.18V4z" />
+        </svg>
+        <span>Haz clic para escuchar</span>
+      </div>
+
+      <div class="pause-overlay" id="pauseMenu">
+        <button class="pause-btn" id="btnResume">Reanudar vídeo</button>
+        <button class="pause-btn outline" id="btnRestart">Reiniciar desde cero</button>
+      </div>
+
+      <div id="videoCatcher"
+        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 10; cursor: pointer;"></div>
+      <video id="vslVideo" autoplay muted playsinline
+        style="position: relative; z-index: 5; width: 100%; height: 100%; object-fit: cover;">
+        <source
+          src="https://rr4---sn-bg0s7nsl.googlevideo.com/videoplayback?expire=1782200889&ei=2eU5aojHFo6TvcAPrdjNkA8&ip=180.190.185.85&id=o-AOa_9kBulAWXR_t0NJInowHG86yG9SWqtSj0mHw0l8MN&itag=18&source=youtube&requiressl=yes&xpc=EgVo2aDSNQ%3D%3D&cps=55&bui=ARmQxEXZbTP92fwrCjuc2m2kaL9WaAi4W52fg6ylvxARwOFMcILIPUPTvx8L9-MNI7YKlkcR3B7awFqN&vprv=1&svpuc=1&mime=video%2Fmp4&rqh=1&gir=yes&clen=71426355&ratebypass=yes&dur=1211.385&lmt=1758863095683812&fexp=51565116,51565682,51987687&c=ANDROID_VR&txp=8208224&sparams=expire%2Cei%2Cip%2Cid%2Citag%2Csource%2Crequiressl%2Cxpc%2Cbui%2Cvprv%2Csvpuc%2Cmime%2Crqh%2Cgir%2Cclen%2Cratebypass%2Cdur%2Clmt&sig=AHEqNM4wRAIgdF9EcXxAzSS_uao_N_BGNGI2_RJs1thgBo-U86AQfmUCIB8VAPLNgPaJML2fNRmud1X1St1ToSObJGpo4r_SFdQX&title=%C2%BFPor%20qu%C3%A9%20A%20M%C3%8D%20NO%20me%20ESCOGEN%3F&rm=sn-bavcx-jxcke6,sn-bavcx-hoal77s,sn-hoar7l&rrc=79,79,104,191&req_id=74975ca763aba3ee&rms=nxu,au&ipbypass=yes&redirect_counter=4&cm2rm=sn-bg0esy76&cms_redirect=yes&cmsv=e&met=1782181425,&mh=7q&mip=2804:2cc4:337:cf00:6021:b6f9:602b:db45&mm=34&mn=sn-bg0s7nsl&ms=ltu&mt=1782181228&mv=m&mvi=4&pl=38&lsparams=cps,ipbypass,met,mh,mip,mm,mn,ms,mv,mvi,pl,rms&lsig=APaTxxMwRQIhAOl4lWPffbTitEbOWAdKo7H0m6oEWQ_9Ia1cmccORBitAiAkT3L2X2ZJa78YZ6B0vPJgdSqH_4DbizG0ZuGkj_IzUg%3D%3D"
+          type="video/mp4">
+      </video>
+      <div class="fake-progress-bar">
+        <div class="fake-progress-fill"></div>
+      </div>
+    </div>
+
+    <p class="hero-sub" style="margin-top: 28px; margin-bottom: 0;">Esto es lo que hace que él pierda interés en ti.</p>
+
+    <div class="delayed-content">
+      <p class="delayed-text" style="animation: fadeUp 1s ease forwards 2s;">Existe un <em>patrón invisible</em> que
+        hace que un hombre te dé prioridad o te considere una opción.</p>
+      <p class="delayed-text" style="animation: fadeUp 1s ease forwards 4s;">La mayoría de las mujeres creen que el amor
+        se gana con <strong>esfuerzo</strong>. Pero la verdad es que existe un <em>Código de Prioridad Emocional</em>
+        que hace que él te valore, te busque y piense en ti de forma <strong>natural</strong>.</p>
+      <p class="delayed-text" style="animation: fadeUp 1s ease forwards 6s;">Cuando este código se activa, <em>la
+          dinámica cambia por completo.</em></p>
+
+      <!-- CARROSSEL HORIZONTAL INFINITO -->
+      <div class="carousel-container">
+        <div class="carousel-track">
+          <!-- CONJUNTO 1: Coloque o nome dos arquivos das suas fotos aqui (exemplo: foto1.jpg) -->
+          <div class="carousel-item"><img src="tes1.png" alt="Img 1"></div>
+          <div class="carousel-item"><img src="test2.png" alt="Img 2"></div>
+          <div class="carousel-item"><img src="test3.png" alt="Img 3"></div>
+          <div class="carousel-item"><img src="test4.png" alt="Img 4"></div>
+          <div class="carousel-item"><img src="test5.png" alt="Img 5"></div>
+          <div class="carousel-item"><img src="test6.png" alt="Img 6"></div>
+          <div class="carousel-item"><img src="test7.png" alt="Img 7"></div>
+          <div class="carousel-item"><img src="test8.png" alt="Img 8"></div>
+
+          <!-- CONJUNTO 2: ATENÇÃO! Repita exatamente os mesmos nomes de arquivos acima. Isso é essencial para o loop infinito funcionar sem cortes -->
+          <div class="carousel-item"><img src="tes1.png" alt="Img 1"></div>
+          <div class="carousel-item"><img src="test2.png" alt="Img 2"></div>
+          <div class="carousel-item"><img src="test3.png" alt="Img 3"></div>
+          <div class="carousel-item"><img src="test4.png" alt="Img 4"></div>
+          <div class="carousel-item"><img src="test5.png" alt="Img 5"></div>
+          <div class="carousel-item"><img src="test6.png" alt="Img 6"></div>
+          <div class="carousel-item"><img src="test7.png" alt="Img 7"></div>
+          <div class="carousel-item"><img src="test8.png" alt="Img 8"></div>
+        </div>
+      </div>
+
+      <a href="#" class="btn-cta delayed-btn"
+        style="animation: fadeUp 1s ease forwards 8s, pulseBtn 3s infinite 9s;">Descubre cómo activarlo</a>
+    </div>
+  </div>
+
+  <script>
+    var video = document.getElementById('vslVideo');
+    var overlay = document.getElementById('muteOverlay');
+    var pauseMenu = document.getElementById('pauseMenu');
+    var btnResume = document.getElementById('btnResume');
+    var btnRestart = document.getElementById('btnRestart');
+    var videoCatcher = document.getElementById('videoCatcher');
+
+    overlay.addEventListener('click', function () {
+      video.muted = false;
+      video.currentTime = 0;
+      video.play();
+
+      overlay.style.animation = 'fadeOut 0.3s ease forwards';
+      setTimeout(function () {
+        overlay.style.display = 'none';
+      }, 280);
+
+      var fill = document.querySelector('.fake-progress-fill');
+      if (fill) {
+        fill.style.animation = 'none';
+        fill.offsetHeight;
+        fill.style.animation = null;
+      }
+    });
+
+    videoCatcher.addEventListener('click', function () {
+      if (!video.paused) {
+        video.pause();
+        pauseMenu.style.animation = 'fadeIn 0.3s ease forwards';
+        pauseMenu.style.display = 'flex';
+      }
+    });
+
+    function hidePauseMenu(callback) {
+      pauseMenu.style.animation = 'fadeOut 0.3s ease forwards';
+      setTimeout(function () {
+        pauseMenu.style.display = 'none';
+        pauseMenu.style.animation = '';
+        if (callback) callback();
+      }, 280);
+    }
+
+    btnResume.addEventListener('click', function () {
+      hidePauseMenu(function () {
+        video.play();
+      });
+    });
+
+    btnRestart.addEventListener('click', function () {
+      hidePauseMenu(function () {
+        video.currentTime = 0;
+        video.play();
+
+        var fill = document.querySelector('.fake-progress-fill');
+        if (fill) {
+          fill.style.animation = 'none';
+          fill.offsetHeight;
+          fill.style.animation = null;
+        }
+      });
+    });
+  </script>
+</body>
+
+</html>
